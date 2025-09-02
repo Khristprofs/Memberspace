@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>memberspace — Share Your Links, Connect Everywhere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="memberspace.css" />
+</head>
+
+<body>
+
+    <header class="site-header" id="top">
+        <div class="header-inner">
+
+            <a href="#top" class="brand">
+                <span class="logo">ms</span>
+                <span class="brand-name">memberspace</span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu" />
+            <label for="nav-toggle" class="hamburger" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#tutorials">Tutorials</a></li>
+
+                    <li class="has-dropdown">
+                        <a href="#resources">Resources <i class="bi bi-chevron-down"></i></a>
+                        <ul class="dropdown" aria-label="submenu">
+                            <li><a href="#">Docs <i class="bi bi-journal-text"></i></a></li>
+                            <li><a href="#">API <i class="bi bi-braces"></i></a></li>
+                            <li><a href="#">Templates <i class="bi bi-columns-gap"></i></a></li>
+                            <li><a href="#">Community <i class="bi bi-people"></i></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="cta">
+                <a class="btn ghost" href="#login"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                <a class="btn solid" href="#get-started"><i class="bi bi-rocket-takeoff"></i> Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero" aria-label="Hero">
+            <div class="hero-inner container">
+                <div class="hero-copy">
+                    <h1>Share your social links in one place.</h1>
+                    <p>
+                        memberspace lets you create a beautiful link hub that works everywhere —
+                        connect your audience across the digital landscape with a single profile.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn solid xl" href="#get-started"><i class="bi bi-magic"></i> Get Started Free</a>
+                        <a class="btn ghost xl" href="#about"><i class="bi bi-info-circle"></i> Learn More</a>
+                    </div>
+
+                    <div class="badges">
+                        <span><i class="bi bi-shield-check"></i> Privacy-first</span>
+                        <span><i class="bi bi-lightning-charge"></i> Fast setup</span>
+                        <span><i class="bi bi-phone"></i> Mobile ready</span>
+                    </div>
+                </div>
+
+                <div class="hero-device">
+                    <div class="device-top"></div>
+                    <div class="device-screen">
+                        <div class="profile">
+                            <img src="images/face.avif"
+                                alt="Profile" />
+                            <h3>@hello_space</h3>
+                            <p>Creator · Community Builder</p>
+                        </div>
+                        <ul class="link-list">
+                            <li><i class="bi bi-instagram"></i> Instagram</li>
+                            <li><i class="bi bi-twitter-x"></i> Twitter / X</li>
+                            <li><i class="bi bi-tiktok"></i> TikTok</li>
+                            <li><i class="bi bi-youtube"></i> YouTube</li>
+                            <li><i class="bi bi-linkedin"></i> LinkedIn</li>
+                            <li><i class="bi bi-globe2"></i> Website</li>
+                        </ul>
+                        <button class="btn pill"><i class="bi bi-link-45deg"></i> Copy Link Hub</button>
+                    </div>
+                </div>
+            </div>
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+            <div class="shape s3"></div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Why memberspace?</h2>
+                    <p>Build once, share everywhere — supercharge your profile with a link hub that grows with you.</p>
+                </header>
+
+                <div class="features">
+                    <article class="card feature">
+                        <i class="bi bi-pencil-square"></i>
+                        <h3>Customize</h3>
+                        <p>Craft your brand with themes, gradients, and layouts. Zero code required.</p>
+                    </article>
+                    <article class="card feature">
+                        <i class="bi bi-bar-chart-line"></i>
+                        <h3>Insights</h3>
+                        <p>Understand clicks & sources with privacy-friendly analytics.</p>
+                    </article>
+                    <article class="card feature">
+                        <i class="bi bi-shield-lock"></i>
+                        <h3>Secure</h3>
+                        <p>Best-in-class security, SSL everywhere, and GDPR friendly by default.</p>
+                    </article>
+                    <article class="card feature">
+                        <i class="bi bi-stars"></i>
+                        <h3>Grow</h3>
+                        <p>Collect emails, add CTAs, and drive traffic to what matters most.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing section" id="pricing" aria-label="Pricing">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Simple, transparent pricing</h2>
+                    <p>Start free. Upgrade when you’re ready. Cancel anytime.</p>
+                </header>
+
+                <div class="pricing-grid">
+                    <article class="card price">
+                        <div class="price-head">
+                            <h3>Free</h3>
+                            <p class="price-value">$0<span>/mo</span></p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="bi bi-check2-circle"></i> Unlimited links</li>
+                            <li><i class="bi bi-check2-circle"></i> 1 theme</li>
+                            <li><i class="bi bi-check2-circle"></i> Basic analytics</li>
+                            <li class="muted"><i class="bi bi-x-circle"></i> Custom domain</li>
+                            <li class="muted"><i class="bi bi-x-circle"></i> Team seats</li>
+                        </ul>
+                        <a href="#get-started" class="btn outline">Get Free</a>
+                    </article>
+
+                    <article class="card price highlighted">
+                        <div class="ribbon">Popular</div>
+                        <div class="price-head">
+                            <h3>Intermediate</h3>
+                            <p class="price-value">$9<span>/mo</span></p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="bi bi-check2-circle"></i> Everything in Free</li>
+                            <li><i class="bi bi-check2-circle"></i> 10 themes</li>
+                            <li><i class="bi bi-check2-circle"></i> Advanced analytics</li>
+                            <li><i class="bi bi-check2-circle"></i> Custom domain</li>
+                            <li class="muted"><i class="bi bi-x-circle"></i> Team seats</li>
+                        </ul>
+                        <a href="#get-started" class="btn solid">Choose Plan</a>
+                    </article>
+
+                    <article class="card price">
+                        <div class="price-head">
+                            <h3>Pro</h3>
+                            <p class="price-value">$19<span>/mo</span></p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="bi bi-check2-circle"></i> Everything in Intermediate</li>
+                            <li><i class="bi bi-check2-circle"></i> A/B testing</li>
+                            <li><i class="bi bi-check2-circle"></i> Email capture</li>
+                            <li><i class="bi bi-check2-circle"></i> Team seats (3)</li>
+                            <li class="muted"><i class="bi bi-x-circle"></i> SSO & SAML</li>
+                        </ul>
+                        <a href="#get-started" class="btn outline">Go Pro</a>
+                    </article>
+
+                    <article class="card price">
+                        <div class="price-head">
+                            <h3>Super Pro</h3>
+                            <p class="price-value">$49<span>/mo</span></p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="bi bi-check2-circle"></i> Everything in Pro</li>
+                            <li><i class="bi bi-check2-circle"></i> White-label</li>
+                            <li><i class="bi bi-check2-circle"></i> SSO & SAML</li>
+                            <li><i class="bi bi-check2-circle"></i> Team seats (10)</li>
+                            <li><i class="bi bi-check2-circle"></i> Priority support</li>
+                        </ul>
+                        <a href="#get-started" class="btn outline">Scale Up</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tutorials section" id="tutorials" aria-label="Tutorials">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Quick start tutorials</h2>
+                    <p>Learn the essentials in minutes — from setup to sharing.</p>
+                </header>
+
+                <ol class="steps">
+                    <li class="step card">
+                        <span class="step-num">1</span>
+                        <h3>Create your profile</h3>
+                        <p>Claim your handle, upload an avatar, and pick a theme that fits your brand.</p>
+                    </li>
+                    <li class="step card">
+                        <span class="step-num">2</span>
+                        <h3>Add your links</h3>
+                        <p>Connect Instagram, TikTok, Twitter/X, YouTube, LinkedIn, and your website.</p>
+                    </li>
+                    <li class="step card">
+                        <span class="step-num">3</span>
+                        <h3>Share everywhere</h3>
+                        <p>Embed your link hub in bios, emails, and QR codes for instant discovery.</p>
+                    </li>
+                    <li class="step card">
+                        <span class="step-num">4</span>
+                        <h3>Track & grow</h3>
+                        <p>Use analytics to understand your audience and optimize performance.</p>
+                    </li>
+                </ol>
+            </div>
+            <div class="tutorials-bg"></div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" aria-label="Footer">
+        <div class="container footer-grid">
+            <div class="foot-brand">
+                <a href="#top" class="brand">
+                    <span class="logo">ms</span>
+                    <span class="brand-name">memberspace</span>
+                </a>
+                <p class="tagline">One link to connect your world.</p>
+            </div>
+
+            <nav class="foot-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#tutorials">Tutorials</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </nav>
+
+            <div class="foot-social">
+                <h4>Follow</h4>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="legal">
+            <p>© <span id="year">2025</span> memberspace. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
